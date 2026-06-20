@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutNote"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_titre"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/blanc"
+        android:textColorHint="#CCFFFFFF"
+        android:background="@null"
+        android:inputType="text"
+        android:autofillHints="name" />
+
+    <EditText
+        android:id="@+id/etContenu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="@string/hint_contenu"
+        android:textSize="11sp"
+        android:textColor="@color/blanc"
+        android:textColorHint="#CCFFFFFF"
+        android:background="@null"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:autofillHints="no" />
+
+    <Button
+        android:id="@+id/btnAction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_creer"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/noir"
+        android:textColor="@color/blanc"
+        android:padding="16dp" />
+
+</LinearLayout>

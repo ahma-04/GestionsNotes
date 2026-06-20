@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutPrincipal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/blanc">
+
+    <EditText
+        android:id="@+id/etRecherche"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Rechercher"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:background="@drawable/bg_recherche"
+        android:padding="10dp"
+        android:textSize="11sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnFavoris" />
+
+    <TextView
+        android:id="@+id/btnFavoris"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Favoris"
+        android:textSize="11sp"
+        android:padding="10dp"
+        android:background="@drawable/bg_favoris"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintTop_toTopOf="@id/etRecherche"
+        app:layout_constraintEnd_toStartOf="@id/btnModeSombre"
+        app:layout_constraintBottom_toBottomOf="@id/etRecherche" />
+
+    <ImageView
+        android:id="@+id/btnModeSombre"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@android:drawable/ic_menu_day"
+        android:padding="4dp"
+        app:layout_constraintTop_toTopOf="@id/etRecherche"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/etRecherche" />
+
+    <TextView
+        android:id="@+id/tvCompteur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 note(s)"
+        android:textSize="9sp"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/etRecherche"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/btnTri"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="↕ Trier A→Z"
+        android:textSize="9sp"
+        android:textColor="@color/gris"
+        android:padding="4dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/etRecherche"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAucuneNote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aucune notes"
+        android:textSize="11sp"
+        android:textColor="@color/gris"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/tvCompteur"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/paletteCouleurs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@id/fabAjouter"
+        app:layout_constraintEnd_toEndOf="@id/fabAjouter">
+
+        <View android:id="@+id/couleurVert"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_vert"
+            android:layout_marginBottom="6dp" />
+
+        <View android:id="@+id/couleurRouge"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_rouge"
+            android:layout_marginBottom="6dp" />
+
+        <View android:id="@+id/couleurBleu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_bleu"
+            android:layout_marginBottom="6dp" />
+
+        <View android:id="@+id/couleurJaune"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_jaune"
+            android:layout_marginBottom="6dp" />
+
+        <View android:id="@+id/couleurOrange"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_orange"
+            android:layout_marginBottom="6dp" />
+
+        <View android:id="@+id/couleurGris"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/cercle_gris"
+            android:layout_marginBottom="6dp" />
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAjouter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_input_add"
+        android:backgroundTint="@color/noir"
+        android:layout_marginBottom="16dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
